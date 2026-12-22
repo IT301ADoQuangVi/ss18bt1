@@ -61,8 +61,8 @@ Ban đầu: `[Cải ngọt 18000, Cà chua 25000, Hành lá 8000, Khoai tây 320
 |---|---|---|
 | B1 (i=0) | Hành lá 8000 | Hành lá 8000, Cà chua 25000, Cải ngọt 18000, Khoai tây 32000, Cà rốt 22000 |
 | B2 (i=1) | Cải ngọt 18000 | Hành lá 8000, Cải ngọt 18000, Cà chua 25000, Khoai tây 32000, Cà rốt 22000 |
-| B3 (i=2) | Cà chua 25000 | Hành lá 8000, Cải ngọt 18000, Cà chua 25000, Khoai tây 32000, Cà rốt 22000 |
-| B4 (i=3) | Cà rốt 22000 | Hành lá 8000, Cải ngọt 18000, Cà rốt 22000, Khoai tây 32000, Cà chua 25000 |
+| B3 (i=2) | Cà rốt 22000 | Hành lá 8000, Cải ngọt 18000, Cà rốt 22000, Khoai tây 32000, Cà chua 25000 |
+| B4 (i=3) | Cà chua 25000 | Hành lá 8000, Cải ngọt 18000, Cà rốt 22000, Cà chua 25000, Khoai tây 32000 |
 
 Kết quả cuối: `Hành lá 8000, Cải ngọt 18000, Cà rốt 22000, Cà chua 25000, Khoai tây 32000`.
 
